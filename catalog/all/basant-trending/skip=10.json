@@ -1,0 +1,238 @@
+{
+  "metas": [
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Wednesday",
+      "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt5180504",
+      "type": "series",
+      "name": "The Witcher",
+      "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt15435876",
+      "type": "series",
+      "name": "The Penguin",
+      "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Sh\u014dgun",
+      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt14452776",
+      "type": "series",
+      "name": "The Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt14452776/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "name": "Ted Lasso",
+      "poster": "https://images.metahub.space/poster/medium/tt10986410/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt2356777",
+      "type": "series",
+      "name": "True Detective",
+      "poster": "https://images.metahub.space/poster/medium/tt2356777/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt2802850",
+      "type": "series",
+      "name": "Fargo",
+      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt13210838",
+      "type": "series",
+      "name": "The Gentlemen",
+      "poster": "https://images.metahub.space/poster/medium/tt13210838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt13406094",
+      "type": "series",
+      "name": "The White Lotus",
+      "poster": "https://images.metahub.space/poster/medium/tt13406094/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt31806037",
+      "type": "series",
+      "name": "Adolescence",
+      "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27995114",
+      "type": "series",
+      "name": "Dept. Q",
+      "poster": "https://images.metahub.space/poster/medium/tt27995114/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Paramount+"
+    },
+    {
+      "id": "tt30459041",
+      "type": "series",
+      "name": "Your Friends & Neighbors",
+      "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt27444205",
+      "type": "series",
+      "name": "Paradise",
+      "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "A Complete Unknown",
+      "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt20215234",
+      "type": "movie",
+      "name": "Conclave",
+      "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Family animation \u00b7 On OTT"
+    },
+    {
+      "id": "tt4772188",
+      "type": "movie",
+      "name": "Flow",
+      "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Family animation \u00b7 On OTT"
+    }
+  ]
+}

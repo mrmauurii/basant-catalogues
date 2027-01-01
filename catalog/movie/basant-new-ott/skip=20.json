@@ -1,0 +1,175 @@
+{
+  "metas": [
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt13751694",
+      "type": "movie",
+      "name": "Animal",
+      "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt15354916",
+      "type": "movie",
+      "name": "Jawan",
+      "poster": "https://images.metahub.space/poster/medium/tt15354916/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt13406094",
+      "type": "series",
+      "name": "The White Lotus",
+      "poster": "https://images.metahub.space/poster/medium/tt13406094/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt31806037",
+      "type": "series",
+      "name": "Adolescence",
+      "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27995114",
+      "type": "series",
+      "name": "Dept. Q",
+      "poster": "https://images.metahub.space/poster/medium/tt27995114/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Paramount+"
+    },
+    {
+      "id": "tt27444205",
+      "type": "series",
+      "name": "Paradise",
+      "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "A Complete Unknown",
+      "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt20215234",
+      "type": "movie",
+      "name": "Conclave",
+      "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt4772188",
+      "type": "movie",
+      "name": "Flow",
+      "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt8999762",
+      "type": "movie",
+      "name": "The Brutalist",
+      "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Horror \u00b7 On OTT"
+    }
+  ]
+}

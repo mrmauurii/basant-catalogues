@@ -1,0 +1,112 @@
+{
+  "metas": [
+    {
+      "id": "tt28228084",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://images.metahub.space/poster/medium/tt28228084/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Hindi action \u00b7 In cinemas since 24 Dec 2026 (AU/India) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt21357150",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Marvel \u00b7 In cinemas since 17 Dec 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "In cinemas since 16 Dec 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt37454145",
+      "type": "movie",
+      "name": "Mysaa",
+      "poster": "https://images.metahub.space/poster/medium/tt37454145/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "Hindi/Telugu action \u00b7 In cinemas since 1 Jan 2027 (India) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Open World",
+      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "In cinemas since 26 Dec 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Horror \u00b7 In cinemas since 1 Jan 2027 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "In cinemas since 19 Nov 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt32557122",
+      "type": "movie",
+      "name": "The Angry Birds Movie 3",
+      "poster": "https://images.metahub.space/poster/medium/tt32557122/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Family animation \u00b7 In cinemas since 26 Dec 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "In cinemas since 1 Jan 2027 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Comedy \u00b7 In cinemas since 26 Nov 2026 (AU) \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt26443597",
+      "type": "movie",
+      "name": "Zootopia 2",
+      "poster": "https://images.metahub.space/poster/medium/tt26443597/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "Family animation \u00b7 In cinemas \u2014 OTT later, TorBox may be cam quality until OTT"
+    },
+    {
+      "id": "tt19847976",
+      "type": "movie",
+      "name": "Wicked: For Good",
+      "poster": "https://images.metahub.space/poster/medium/tt19847976/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "In cinemas \u2014 OTT later, TorBox may be cam quality until OTT"
+    }
+  ]
+}

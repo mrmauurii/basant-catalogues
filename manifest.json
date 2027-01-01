@@ -1,6 +1,6 @@
 {
   "id": "community.basant.catalogues",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "name": "Boonie",
   "description": "Netflix-style personal rows for Basant: Top 10 in the World, Trending, Top Picks, Because You Watched, Trending in India, Bollywood, Watchlist, Coming Soon. Mixed movies+series. Catalogue only \u2014 streams via TorBox.",
   "logo": "https://images.metahub.space/poster/medium/tt4574334/img",
@@ -19,67 +19,457 @@
     {
       "type": "all",
       "id": "basant-top10-world",
-      "name": "Top 10 World"
+      "name": "Top 10 World",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-trending",
-      "name": "Trending Now"
+      "name": "Trending Now",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-top-picks",
-      "name": "Top Picks"
+      "name": "Top Picks",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-because-dhurandhar",
-      "name": "Because You Watched"
+      "name": "Because You Watched",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-because-scifi",
-      "name": "More Like Pluribus"
+      "name": "More Like Pluribus",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-new-ott",
-      "name": "New on OTT"
+      "name": "New on OTT",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-in-theatre",
-      "name": "In Theatre Now"
+      "name": "In Theatre Now",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-india",
-      "name": "India Trending"
+      "name": "India Trending",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-bollywood",
-      "name": "Bollywood"
+      "name": "Bollywood",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-marvel",
-      "name": "Marvel & More"
+      "name": "Marvel & More",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-watchlist",
-      "name": "Watchlist"
+      "name": "Watchlist",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-coming-soon",
-      "name": "Coming Soon"
+      "name": "Coming Soon",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "all",
       "id": "basant-watched",
-      "name": "Watched"
+      "name": "Watched",
+      "pageSize": 50,
+      "extra": [
+        {
+          "name": "skip",
+          "options": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "isRequired": false
+        }
+      ]
     }
   ],
   "behaviorHints": {

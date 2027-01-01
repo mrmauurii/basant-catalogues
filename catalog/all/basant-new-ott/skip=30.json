@@ -1,0 +1,85 @@
+{
+  "metas": [
+    {
+      "id": "tt27444205",
+      "type": "series",
+      "name": "Paradise",
+      "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "A Complete Unknown",
+      "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt20215234",
+      "type": "movie",
+      "name": "Conclave",
+      "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt4772188",
+      "type": "movie",
+      "name": "Flow",
+      "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt8999762",
+      "type": "movie",
+      "name": "The Brutalist",
+      "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Horror \u00b7 On OTT"
+    }
+  ]
+}

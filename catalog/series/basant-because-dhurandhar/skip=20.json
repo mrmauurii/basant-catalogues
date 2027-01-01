@@ -1,0 +1,148 @@
+{
+  "metas": [
+    {
+      "id": "tt2905838",
+      "type": "movie",
+      "name": "Bang Bang",
+      "poster": "https://images.metahub.space/poster/medium/tt2905838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2016894",
+      "type": "movie",
+      "name": "Ek Tha Tiger",
+      "poster": "https://images.metahub.space/poster/medium/tt2016894/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt5956100",
+      "type": "movie",
+      "name": "Tiger Zinda Hai",
+      "poster": "https://images.metahub.space/poster/medium/tt5956100/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt3495000",
+      "type": "movie",
+      "name": "Mardaani",
+      "poster": "https://images.metahub.space/poster/medium/tt3495000/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt5668770",
+      "type": "movie",
+      "name": "Mardaani 2",
+      "poster": "https://images.metahub.space/poster/medium/tt5668770/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt0811066",
+      "type": "movie",
+      "name": "Shootout at Lokhandwala",
+      "poster": "https://images.metahub.space/poster/medium/tt0811066/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "description": "Hindi crime \u00b7 On OTT"
+    },
+    {
+      "id": "tt0296574",
+      "type": "movie",
+      "name": "Company",
+      "poster": "https://images.metahub.space/poster/medium/tt0296574/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "description": "Hindi crime \u00b7 On OTT"
+    },
+    {
+      "id": "tt0195231",
+      "type": "movie",
+      "name": "Satya",
+      "poster": "https://images.metahub.space/poster/medium/tt0195231/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "description": "Hindi crime \u00b7 On OTT"
+    },
+    {
+      "id": "tt11649338",
+      "type": "movie",
+      "name": "Black Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "Hindi crime \u00b7 On OTT"
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "name": "Gangs of Wasseypur",
+      "poster": "https://images.metahub.space/poster/medium/tt1954470/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt0488414",
+      "type": "movie",
+      "name": "Omkara",
+      "poster": "https://images.metahub.space/poster/medium/tt0488414/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt0379370",
+      "type": "movie",
+      "name": "Maqbool",
+      "poster": "https://images.metahub.space/poster/medium/tt0379370/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt3390572",
+      "type": "movie",
+      "name": "Haider",
+      "poster": "https://images.metahub.space/poster/medium/tt3390572/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt1274295",
+      "type": "movie",
+      "name": "Kaminey",
+      "poster": "https://images.metahub.space/poster/medium/tt1274295/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2882328",
+      "type": "movie",
+      "name": "Ugly",
+      "poster": "https://images.metahub.space/poster/medium/tt2882328/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt13899566",
+      "type": "series",
+      "name": "Special Ops 1.5: The Himmat Story",
+      "poster": "https://images.metahub.space/poster/medium/tt13899566/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Disney+ Hotstar"
+    }
+  ]
+}

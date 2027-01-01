@@ -1,0 +1,58 @@
+{
+  "metas": [
+    {
+      "id": "tt0488414",
+      "type": "movie",
+      "name": "Omkara",
+      "poster": "https://images.metahub.space/poster/medium/tt0488414/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt0379370",
+      "type": "movie",
+      "name": "Maqbool",
+      "poster": "https://images.metahub.space/poster/medium/tt0379370/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt3390572",
+      "type": "movie",
+      "name": "Haider",
+      "poster": "https://images.metahub.space/poster/medium/tt3390572/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt1274295",
+      "type": "movie",
+      "name": "Kaminey",
+      "poster": "https://images.metahub.space/poster/medium/tt1274295/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2882328",
+      "type": "movie",
+      "name": "Ugly",
+      "poster": "https://images.metahub.space/poster/medium/tt2882328/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt13899566",
+      "type": "series",
+      "name": "Special Ops 1.5: The Himmat Story",
+      "poster": "https://images.metahub.space/poster/medium/tt13899566/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Disney+ Hotstar"
+    }
+  ]
+}

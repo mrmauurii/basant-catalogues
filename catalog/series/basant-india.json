@@ -170,6 +170,105 @@
       "posterShape": "poster",
       "releaseInfo": "2024",
       "description": "On Netflix"
+    },
+    {
+      "id": "tt17524566",
+      "type": "series",
+      "name": "Guns & Gulaabs",
+      "poster": "https://images.metahub.space/poster/medium/tt17524566/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt19072562",
+      "type": "series",
+      "name": "Kaala Paani",
+      "poster": "https://images.metahub.space/poster/medium/tt19072562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27853283",
+      "type": "series",
+      "name": "Kohrra",
+      "poster": "https://images.metahub.space/poster/medium/tt27853283/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt22297578",
+      "type": "series",
+      "name": "Cat",
+      "poster": "https://images.metahub.space/poster/medium/tt22297578/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt11150912",
+      "type": "series",
+      "name": "Jamtara: Sabka Number Ayega",
+      "poster": "https://images.metahub.space/poster/medium/tt11150912/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt12714854",
+      "type": "series",
+      "name": "Mumbai Diaries",
+      "poster": "https://images.metahub.space/poster/medium/tt12714854/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt28489281",
+      "type": "series",
+      "name": "The Freelancer",
+      "poster": "https://images.metahub.space/poster/medium/tt28489281/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt12448030",
+      "type": "series",
+      "name": "Aarya",
+      "poster": "https://images.metahub.space/poster/medium/tt12448030/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt1399664",
+      "type": "series",
+      "name": "The Night Manager",
+      "poster": "https://images.metahub.space/poster/medium/tt1399664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt15327088",
+      "type": "movie",
+      "name": "Kantara",
+      "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt7466810",
+      "type": "movie",
+      "name": "777 Charlie",
+      "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On OTT"
     }
   ]
 }

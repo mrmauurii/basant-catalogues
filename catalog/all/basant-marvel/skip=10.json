@@ -1,0 +1,166 @@
+{
+  "metas": [
+    {
+      "id": "tt0120611",
+      "type": "movie",
+      "name": "Blade",
+      "poster": "https://images.metahub.space/poster/medium/tt0120611/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt0120667",
+      "type": "movie",
+      "name": "Fantastic Four",
+      "poster": "https://images.metahub.space/poster/medium/tt0120667/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt2357547",
+      "type": "series",
+      "name": "Jessica Jones",
+      "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt3322314",
+      "type": "series",
+      "name": "Luke Cage",
+      "poster": "https://images.metahub.space/poster/medium/tt3322314/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt3322310",
+      "type": "series",
+      "name": "Iron Fist",
+      "poster": "https://images.metahub.space/poster/medium/tt3322310/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt4230076",
+      "type": "series",
+      "name": "The Defenders",
+      "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt3475734",
+      "type": "series",
+      "name": "Agent Carter",
+      "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt2364582",
+      "type": "series",
+      "name": "Agents of S.H.I.E.L.D.",
+      "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt1236246",
+      "type": "series",
+      "name": "Runaways",
+      "poster": "https://images.metahub.space/poster/medium/tt1236246/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt5614844",
+      "type": "series",
+      "name": "Cloak & Dagger",
+      "poster": "https://images.metahub.space/poster/medium/tt5614844/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt5675620",
+      "type": "series",
+      "name": "The Punisher",
+      "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt1270797",
+      "type": "movie",
+      "name": "Venom",
+      "poster": "https://images.metahub.space/poster/medium/tt1270797/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt5108870",
+      "type": "movie",
+      "name": "Morbius",
+      "poster": "https://images.metahub.space/poster/medium/tt5108870/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt11057302",
+      "type": "movie",
+      "name": "Madame Web",
+      "poster": "https://images.metahub.space/poster/medium/tt11057302/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt13157618",
+      "type": "series",
+      "name": "Secret Invasion",
+      "poster": "https://images.metahub.space/poster/medium/tt13157618/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt1270798",
+      "type": "movie",
+      "name": "X-Men: First Class",
+      "poster": "https://images.metahub.space/poster/medium/tt1270798/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt3385516",
+      "type": "movie",
+      "name": "X-Men: Apocalypse",
+      "poster": "https://images.metahub.space/poster/medium/tt3385516/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt1430132",
+      "type": "movie",
+      "name": "The Wolverine",
+      "poster": "https://images.metahub.space/poster/medium/tt1430132/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "On Disney+"
+    }
+  ]
+}
