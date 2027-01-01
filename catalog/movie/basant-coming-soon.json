@@ -82,24 +82,6 @@
       "description": "Coming 20 Jan 2027 \u00b7 Prime Video"
     },
     {
-      "id": "tt21357150",
-      "type": "movie",
-      "name": "Avengers: Doomsday",
-      "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "In cinemas since 18 Dec 2026 \u00b7 OTT date TBA"
-    },
-    {
-      "id": "tt31378509",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "In cinemas since 18 Dec 2026 \u00b7 OTT date TBA"
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
