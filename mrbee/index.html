@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MrBee</title>
+<meta name="description" content="MrBee — your personal Netflix-feel rows, powered by Boonie.">
+<meta name="theme-color" content="#0b0b0f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MrBee">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#" id="logoHome" aria-label="MrBee home">Mr<span>Bee</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button data-view="home" class="navbtn active">Home</button>
+    <button data-view="search" class="navbtn">Search</button>
+    <button data-view="addons" class="navbtn">Addons</button>
+  </nav>
+  <button id="installBtn" class="install hidden">Install</button>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="view-home" class="view">
+    <div id="hero" class="hero" aria-live="polite">
+      <div class="hero-shade"></div>
+      <div class="hero-body">
+        <p class="eyebrow">🐝 Boonie picks for you</p>
+        <h1 id="heroTitle">Loading…</h1>
+        <p id="heroMeta" class="hero-meta"></p>
+        <p id="heroDesc" class="hero-desc"></p>
+        <div class="hero-actions">
+          <button id="heroPlay" class="btn btn-amber">▶ Details</button>
+          <button id="heroList" class="btn btn-ghost">＋ My List</button>
+        </div>
+      </div>
+    </div>
+    <div class="chips" id="filterChips" role="tablist" aria-label="Filter">
+      <button data-filter="all" class="chip active">All</button>
+      <button data-filter="movie" class="chip">Movies</button>
+      <button data-filter="series" class="chip">Series</button>
+      <button data-filter="mylist" class="chip">My List</button>
+    </div>
+    <div id="status" class="status" role="status"></div>
+    <div id="rows"></div>
+    <footer class="foot">Catalogue: Boonie · Streams: your own addons (e.g. TorBox) added in Addons. No keys are stored in this app — addon URLs stay on this device.</footer>
+  </section>
+
+  <!-- SEARCH -->
+  <section id="view-search" class="view hidden">
+    <div class="pagehead"><h2>Search</h2><p>Across everything loaded on Home.</p></div>
+    <div class="searchbox">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Titles, e.g. Severance, Bollywood…" autocomplete="off" enterkeyhint="search">
+      <button id="searchClear" class="hidden" aria-label="Clear search">✕</button>
+    </div>
+    <p id="searchCount" class="muted"></p>
+    <div id="searchGrid" class="grid"></div>
+    <div id="searchEmpty" class="empty hidden">No matches in loaded rows. Try a shorter name.</div>
+  </section>
+
+  <!-- ADDONS -->
+  <section id="view-addons" class="view hidden">
+    <div class="pagehead"><h2>Addons</h2><p>Add a Stremio addon manifest URL. Its catalogs join Home; its streams appear on a title's page. For TorBox, paste <em>your own</em> TorBox addon manifest URL — nothing is built in.</p></div>
+    <form id="addonForm" class="addon-form">
+      <input id="addonUrl" type="url" inputmode="url" placeholder="https://…/manifest.json" autocomplete="off" spellcheck="false" required>
+      <button class="btn btn-amber" type="submit" id="addonAdd">Add</button>
+    </form>
+    <p id="addonMsg" class="muted" role="status"></p>
+    <div id="addonList"></div>
+    <div class="card help">
+      <h3>Install on iPhone</h3>
+      <p>Open this page in Safari → Share → <strong>Add to Home Screen</strong>. It opens full-screen like an app.</p>
+      <h3>Playing streams</h3>
+      <p>Direct MP4/WebM/HLS links play in the built-in player where iOS allows. MKV, magnets and some hosts can't play in a browser — use <strong>Copy</strong> or <strong>Open</strong> to hand the link to your player app.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="Tabs">
+  <button data-view="home" class="tab active"><span>⌂</span>Home</button>
+  <button data-view="search" class="tab"><span>⌕</span>Search</button>
+  <button data-view="addons" class="tab"><span>🧩</span>Addons</button>
+</nav>
+
+<!-- DETAIL -->
+<div id="detail" class="detail hidden" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <button id="detailClose" class="detail-close" aria-label="Close">✕</button>
+  <div class="detail-scroll">
+    <div id="dHero" class="d-hero"><div class="d-shade"></div></div>
+    <div class="d-body">
+      <h2 id="dTitle"></h2>
+      <p id="dMeta" class="d-meta"></p>
+      <p id="dDesc" class="d-desc"></p>
+      <div class="hero-actions">
+        <button id="dList" class="btn btn-ghost">＋ My List</button>
+        <button id="dTrailer" class="btn btn-ghost hidden">Trailer</button>
+      </div>
+      <div id="dEpisodes" class="hidden">
+        <div class="ep-head"><h3>Episodes</h3><select id="seasonSel" aria-label="Season"></select></div>
+        <div id="epList"></div>
+      </div>
+      <div id="dStreams">
+        <h3 id="streamsTitle">Streams</h3>
+        <p id="streamsHint" class="muted"></p>
+        <div id="streamList"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PLAYER -->
+<div id="player" class="player hidden" role="dialog" aria-modal="true" aria-label="Player">
+  <div class="player-head"><strong id="playerTitle"></strong><button id="playerClose" aria-label="Close player">✕</button></div>
+  <video id="video" controls playsinline webkit-playsinline preload="metadata"></video>
+  <p id="playerMsg" class="muted"></p>
+  <div class="hero-actions">
+    <button id="playerOpen" class="btn btn-amber">Open link</button>
+    <button id="playerCopy" class="btn btn-ghost">Copy link</button>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
