@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "The Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Netflix/Max"
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Chapter 4",
+      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Disney+ \u00b7 S2 20 Jan 2027"
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+"
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt2948372",
+      "type": "movie",
+      "name": "Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Netflix"
+    }
+  ]
+}

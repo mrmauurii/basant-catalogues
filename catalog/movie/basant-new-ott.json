@@ -1,0 +1,85 @@
+{
+  "metas": [
+    {
+      "id": "tt30495117",
+      "type": "series",
+      "name": "The Twin",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "1 Jan 2027 \u00b7 Netflix"
+    },
+    {
+      "id": "tt2948372",
+      "type": "movie",
+      "name": "Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "1 Jan 2027 \u00b7 Netflix"
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "Finale 1 Jan \u00b7 Paramount+"
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana",
+      "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "17 Dec 2026 \u00b7 JioHotstar"
+    },
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Prime Video"
+    },
+    {
+      "id": "tt33612209",
+      "type": "movie",
+      "name": "The Devil Wears Prada 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Disney+ since Jul 2026"
+    },
+    {
+      "id": "tt27922706",
+      "type": "movie",
+      "name": "Chhaava",
+      "poster": "https://images.metahub.space/poster/medium/tt27922706/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "Netflix"
+    },
+    {
+      "id": "tt27425164",
+      "type": "movie",
+      "name": "War 2",
+      "poster": "https://images.metahub.space/poster/medium/tt27425164/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "Netflix"
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Netflix"
+    }
+  ]
+}

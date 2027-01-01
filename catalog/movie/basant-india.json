@@ -1,0 +1,112 @@
+{
+  "metas": [
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana",
+      "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "On JioHotstar since 17 Dec 2026"
+    },
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27922706",
+      "type": "movie",
+      "name": "Chhaava",
+      "poster": "https://images.metahub.space/poster/medium/tt27922706/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27425164",
+      "type": "movie",
+      "name": "War 2",
+      "poster": "https://images.metahub.space/poster/medium/tt27425164/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt13751694",
+      "type": "movie",
+      "name": "Animal",
+      "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt12004706",
+      "type": "series",
+      "name": "Panchayat",
+      "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt14392248",
+      "type": "series",
+      "name": "Aspirants",
+      "poster": "https://images.metahub.space/poster/medium/tt14392248/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt9432978",
+      "type": "series",
+      "name": "Kota Factory",
+      "poster": "https://images.metahub.space/poster/medium/tt9432978/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt9398466",
+      "type": "series",
+      "name": "Delhi Crime",
+      "poster": "https://images.metahub.space/poster/medium/tt9398466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt11854694",
+      "type": "series",
+      "name": "Special OPS",
+      "poster": "https://images.metahub.space/poster/medium/tt11854694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt26458038",
+      "type": "movie",
+      "name": "Manjummel Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt26458038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Disney+ Hotstar"
+    }
+  ]
+}

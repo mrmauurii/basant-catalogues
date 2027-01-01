@@ -1,0 +1,77 @@
+{
+  "id": "community.basant.catalogues",
+  "version": "2.1.0",
+  "name": "Boonie",
+  "description": "Netflix-style personal rows for Basant: Top 10 in the World, Trending, Top Picks, Because You Watched, Trending in India, Bollywood, Watchlist, Coming Soon. Mixed movies+series. Catalogue only \u2014 streams via TorBox.",
+  "logo": "https://images.metahub.space/poster/medium/tt4574334/img",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "basant-top10-world",
+      "name": "Top 10 World"
+    },
+    {
+      "type": "movie",
+      "id": "basant-trending",
+      "name": "Trending Now"
+    },
+    {
+      "type": "movie",
+      "id": "basant-top-picks",
+      "name": "Top Picks"
+    },
+    {
+      "type": "movie",
+      "id": "basant-because-dhurandhar",
+      "name": "Because You Watched"
+    },
+    {
+      "type": "series",
+      "id": "basant-because-scifi",
+      "name": "More Like Severance"
+    },
+    {
+      "type": "movie",
+      "id": "basant-new-ott",
+      "name": "New on OTT"
+    },
+    {
+      "type": "movie",
+      "id": "basant-india",
+      "name": "India Trending"
+    },
+    {
+      "type": "movie",
+      "id": "basant-bollywood",
+      "name": "Bollywood"
+    },
+    {
+      "type": "movie",
+      "id": "basant-marvel",
+      "name": "Marvel & More"
+    },
+    {
+      "type": "movie",
+      "id": "basant-watchlist",
+      "name": "Watchlist"
+    },
+    {
+      "type": "movie",
+      "id": "basant-coming-soon",
+      "name": "Coming Soon"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
