@@ -1,6 +1,6 @@
 {
   "id": "community.basant.catalogues",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "name": "Boonie",
   "description": "Netflix-style personal rows for Basant: Top 10 in the World, Trending, Top Picks, Because You Watched, Trending in India, Bollywood, Watchlist, Coming Soon. Mixed movies+series. Catalogue only \u2014 streams via TorBox.",
   "logo": "https://images.metahub.space/poster/medium/tt4574334/img",
@@ -38,7 +38,7 @@
     {
       "type": "series",
       "id": "basant-because-scifi",
-      "name": "More Like Severance"
+      "name": "More Like Pluribus"
     },
     {
       "type": "movie",

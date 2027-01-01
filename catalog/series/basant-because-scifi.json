@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "Prestige sci-fi \u00b7 On Apple TV+"
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "Prestige sci-fi \u00b7 On Apple TV+"
+    },
+    {
       "id": "tt13016388",
       "type": "series",
       "name": "3 Body Problem",
@@ -71,15 +89,6 @@
       "posterShape": "poster",
       "releaseInfo": "2020",
       "description": "On Netflix"
-    },
-    {
-      "id": "tt6723592",
-      "type": "movie",
-      "name": "Tenet",
-      "poster": "https://images.metahub.space/poster/medium/tt6723592/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "description": "On OTT"
     },
     {
       "id": "tt3581920",
