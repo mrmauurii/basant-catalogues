@@ -6,6 +6,8 @@
       "name": "The Twin",
       "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt30495117/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30495117/img",
       "releaseInfo": "2027",
       "description": "#1 \u00b7 New 1 Jan 2027 \u00b7 On Netflix"
     },
@@ -15,6 +17,8 @@
       "name": "Dexter: Resurrection",
       "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt33043892/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
       "releaseInfo": "2025",
       "description": "#2 \u00b7 Season finale 1 Jan \u00b7 On Paramount+"
     },
@@ -24,6 +28,8 @@
       "name": "Stranger Things",
       "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt4574334/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4574334/img",
       "releaseInfo": "2016",
       "description": "#3 \u00b7 Final season \u00b7 On Netflix"
     },
@@ -33,6 +39,8 @@
       "name": "Soul",
       "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2948372/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2948372/img",
       "releaseInfo": "2020",
       "description": "#4 \u00b7 New 1 Jan \u00b7 On Netflix"
     },
@@ -42,6 +50,8 @@
       "name": "Money Heist",
       "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt6468322/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6468322/img",
       "releaseInfo": "2017",
       "description": "#5 \u00b7 Global hit \u00b7 On Netflix"
     },
@@ -51,6 +61,8 @@
       "name": "The Last of Us",
       "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3581920/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3581920/img",
       "releaseInfo": "2023",
       "description": "#6 \u00b7 On HBO/Max"
     },
@@ -60,6 +72,8 @@
       "name": "Severance",
       "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
       "releaseInfo": "2022",
       "description": "#7 \u00b7 On Apple TV+"
     },
@@ -69,6 +83,8 @@
       "name": "Silo",
       "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
       "releaseInfo": "2023",
       "description": "#8 \u00b7 On Apple TV+"
     },
@@ -78,6 +94,8 @@
       "name": "Squid Game",
       "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt10919420/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10919420/img",
       "releaseInfo": "2021",
       "description": "#9 \u00b7 On Netflix"
     },
@@ -87,6 +105,8 @@
       "name": "Wednesday",
       "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13443470/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13443470/img",
       "releaseInfo": "2022",
       "description": "#10 \u00b7 On Netflix"
     }

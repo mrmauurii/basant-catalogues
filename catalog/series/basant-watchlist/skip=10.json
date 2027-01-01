@@ -6,6 +6,8 @@
       "name": "My Client's Wife",
       "poster": "https://images.metahub.space/poster/medium/tt5775536/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5775536/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5775536/img",
       "releaseInfo": "2020",
       "description": "On OTT \u00b7 From your watchlist"
     },
@@ -15,6 +17,8 @@
       "name": "Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1448754/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1448754/img",
       "releaseInfo": "2023",
       "description": "On OTT \u00b7 From your watchlist"
     },
@@ -24,6 +28,8 @@
       "name": "The Sixth Sense",
       "poster": "https://images.metahub.space/poster/medium/tt0167404/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0167404/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0167404/img",
       "releaseInfo": "1999",
       "description": "On OTT \u00b7 From your watchlist"
     },
@@ -33,6 +39,8 @@
       "name": "The Secret Life of Walter Mitty",
       "poster": "https://images.metahub.space/poster/medium/tt0359950/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0359950/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0359950/img",
       "releaseInfo": "2013",
       "description": "On OTT \u00b7 From your watchlist"
     }

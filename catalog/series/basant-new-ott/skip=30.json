@@ -6,6 +6,8 @@
       "name": "Paradise",
       "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27444205/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27444205/img",
       "releaseInfo": "2025",
       "description": "On Disney+/Hulu"
     },
@@ -15,6 +17,8 @@
       "name": "The Studio",
       "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
       "releaseInfo": "2025",
       "description": "On Apple TV+"
     },
@@ -24,6 +28,8 @@
       "name": "Andor",
       "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9253284/img",
       "releaseInfo": "2022",
       "description": "On Disney+"
     },
@@ -33,6 +39,8 @@
       "name": "A Complete Unknown",
       "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11563598/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11563598/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -42,6 +50,8 @@
       "name": "Conclave",
       "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt20215234/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20215234/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -51,6 +61,8 @@
       "name": "The Wild Robot",
       "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt29623480/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29623480/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -60,6 +72,8 @@
       "name": "Flow",
       "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt4772188/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4772188/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -69,6 +83,8 @@
       "name": "The Brutalist",
       "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt8999762/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8999762/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -78,6 +94,8 @@
       "name": "Nosferatu",
       "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5040012/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5040012/img",
       "releaseInfo": "2024",
       "description": "Horror \u00b7 On OTT"
     }

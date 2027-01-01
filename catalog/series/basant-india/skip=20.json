@@ -6,6 +6,8 @@
       "name": "Kaala Paani",
       "poster": "https://images.metahub.space/poster/medium/tt19072562/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt19072562/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19072562/img",
       "releaseInfo": "2023",
       "description": "On Netflix"
     },
@@ -15,6 +17,8 @@
       "name": "Kohrra",
       "poster": "https://images.metahub.space/poster/medium/tt27853283/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27853283/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27853283/img",
       "releaseInfo": "2023",
       "description": "On Netflix"
     },
@@ -24,6 +28,8 @@
       "name": "Cat",
       "poster": "https://images.metahub.space/poster/medium/tt22297578/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt22297578/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22297578/img",
       "releaseInfo": "2022",
       "description": "On Netflix"
     },
@@ -33,6 +39,8 @@
       "name": "Jamtara: Sabka Number Ayega",
       "poster": "https://images.metahub.space/poster/medium/tt11150912/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11150912/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11150912/img",
       "releaseInfo": "2020",
       "description": "On Netflix"
     },
@@ -42,6 +50,8 @@
       "name": "Mumbai Diaries",
       "poster": "https://images.metahub.space/poster/medium/tt12714854/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt12714854/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12714854/img",
       "releaseInfo": "2021",
       "description": "On Prime Video"
     },
@@ -51,6 +61,8 @@
       "name": "The Freelancer",
       "poster": "https://images.metahub.space/poster/medium/tt28489281/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt28489281/img",
+      "logo": "https://images.metahub.space/logo/medium/tt28489281/img",
       "releaseInfo": "2023",
       "description": "On Disney+ Hotstar"
     },
@@ -60,6 +72,8 @@
       "name": "Aarya",
       "poster": "https://images.metahub.space/poster/medium/tt12448030/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt12448030/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12448030/img",
       "releaseInfo": "2020",
       "description": "On Disney+ Hotstar"
     },
@@ -69,6 +83,8 @@
       "name": "The Night Manager",
       "poster": "https://images.metahub.space/poster/medium/tt1399664/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1399664/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1399664/img",
       "releaseInfo": "2016",
       "description": "On Disney+ Hotstar"
     },
@@ -78,6 +94,8 @@
       "name": "Kantara",
       "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt15327088/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15327088/img",
       "releaseInfo": "2022",
       "description": "On Prime Video"
     },
@@ -87,6 +105,8 @@
       "name": "777 Charlie",
       "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt7466810/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7466810/img",
       "releaseInfo": "2022",
       "description": "On OTT"
     }

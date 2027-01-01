@@ -6,6 +6,8 @@
       "name": "Pushpak Vimaan",
       "poster": "https://images.metahub.space/poster/medium/tt50942824/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt50942824/img",
+      "logo": "https://images.metahub.space/logo/medium/tt50942824/img",
       "releaseInfo": "2026",
       "description": "Coming 6 Jan 2027 \u00b7 Netflix (Hindi)"
     },
@@ -15,6 +17,8 @@
       "name": "Baawri",
       "poster": "https://images.metahub.space/poster/medium/tt54059246/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt54059246/img",
+      "logo": "https://images.metahub.space/logo/medium/tt54059246/img",
       "releaseInfo": "2027",
       "description": "Coming 8 Jan 2027 \u00b7 Prime Video (Hindi)"
     },
@@ -24,6 +28,8 @@
       "name": "Bayaan",
       "poster": "https://images.metahub.space/poster/medium/tt32843232/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt32843232/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32843232/img",
       "releaseInfo": "2025",
       "description": "Coming 8 Jan 2027 \u00b7 ZEE5 (reported)"
     },
@@ -33,6 +39,8 @@
       "name": "Anali",
       "poster": "https://images.metahub.space/poster/medium/tt35852251/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt35852251/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35852251/img",
       "releaseInfo": "2027",
       "description": "Coming 12 Jan 2027 \u00b7 JioHotstar"
     },
@@ -42,6 +50,8 @@
       "name": "3 Body Problem",
       "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13016388/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13016388/img",
       "releaseInfo": "2024",
       "description": "Season 2 \u00b7 14 Jan 2027 \u00b7 Netflix"
     },
@@ -51,6 +61,8 @@
       "name": "Lock Upp",
       "poster": "https://images.metahub.space/poster/medium/tt17736900/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt17736900/img",
+      "logo": "https://images.metahub.space/logo/medium/tt17736900/img",
       "releaseInfo": "2022",
       "description": "Coming 16 Jan 2027 \u00b7 Netflix (Hindi)"
     },
@@ -60,6 +72,8 @@
       "name": "Ahsoka",
       "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13622776/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13622776/img",
       "releaseInfo": "2023",
       "description": "Season 2 \u00b7 20 Jan 2027 \u00b7 Disney+"
     },
@@ -69,6 +83,8 @@
       "name": "Bloodaxe",
       "poster": "https://images.metahub.space/poster/medium/tt36048621/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt36048621/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36048621/img",
       "releaseInfo": "2027",
       "description": "Coming 20 Jan 2027 \u00b7 Prime Video"
     },
@@ -78,6 +94,8 @@
       "name": "The Odyssey",
       "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt33764258/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
       "releaseInfo": "2026",
       "description": "Digital since 17 Nov 2026 \u00b7 Subscription OTT (Peacock) TBA early 2027"
     },
@@ -87,6 +105,8 @@
       "name": "Toxic",
       "poster": "https://images.metahub.space/poster/medium/tt27530512/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27530512/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27530512/img",
       "releaseInfo": "2026",
       "description": "In cinemas Aug 2026 \u00b7 OTT (ZEE5) date TBA"
     },
@@ -96,6 +116,8 @@
       "name": "Avengers: Secret Wars",
       "poster": "https://images.metahub.space/poster/medium/tt21361444/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt21361444/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21361444/img",
       "releaseInfo": "2027",
       "description": "Coming 17 Dec 2027 \u00b7 Cinemas, OTT later"
     }

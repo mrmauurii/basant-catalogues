@@ -6,6 +6,8 @@
       "name": "The Twin",
       "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt30495117/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30495117/img",
       "releaseInfo": "2027",
       "description": "1 Jan 2027 \u00b7 Netflix"
     },
@@ -15,6 +17,8 @@
       "name": "Soul",
       "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2948372/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2948372/img",
       "releaseInfo": "2020",
       "description": "1 Jan 2027 \u00b7 Netflix"
     },
@@ -24,6 +28,8 @@
       "name": "Dexter: Resurrection",
       "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt33043892/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
       "releaseInfo": "2025",
       "description": "Finale 1 Jan \u00b7 Paramount+"
     },
@@ -33,6 +39,8 @@
       "name": "The Devil Wears Prada 2",
       "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt33612209/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33612209/img",
       "releaseInfo": "2026",
       "description": "Disney+ since Jul 2026"
     },
@@ -42,6 +50,8 @@
       "name": "Chhaava",
       "poster": "https://images.metahub.space/poster/medium/tt27922706/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27922706/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27922706/img",
       "releaseInfo": "2025",
       "description": "Netflix"
     },
@@ -51,6 +61,8 @@
       "name": "War 2",
       "poster": "https://images.metahub.space/poster/medium/tt27425164/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27425164/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27425164/img",
       "releaseInfo": "2025",
       "description": "Netflix"
     },
@@ -60,6 +72,8 @@
       "name": "Mahavatar Narsimha",
       "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt34365591/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34365591/img",
       "releaseInfo": "2024",
       "description": "Netflix"
     },
@@ -69,6 +83,8 @@
       "name": "Wednesday",
       "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13443470/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13443470/img",
       "releaseInfo": "2022",
       "description": "On Netflix"
     },
@@ -78,6 +94,8 @@
       "name": "The Witcher",
       "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5180504/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5180504/img",
       "releaseInfo": "2019",
       "description": "On Netflix"
     },
@@ -87,6 +105,8 @@
       "name": "The Penguin",
       "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt15435876/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15435876/img",
       "releaseInfo": "2024",
       "description": "On HBO/Max"
     },
@@ -96,6 +116,8 @@
       "name": "Sh\u014dgun",
       "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2788316/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2788316/img",
       "releaseInfo": "2024",
       "description": "On Disney+/Hulu"
     },
@@ -105,6 +127,8 @@
       "name": "The Bear",
       "poster": "https://images.metahub.space/poster/medium/tt14452776/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt14452776/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14452776/img",
       "releaseInfo": "2022",
       "description": "On Disney+/Hulu"
     },
@@ -114,6 +138,8 @@
       "name": "Slow Horses",
       "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5875444/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
       "releaseInfo": "2022",
       "description": "On Apple TV+"
     },
@@ -123,6 +149,8 @@
       "name": "Only Murders in the Building",
       "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11691774/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
       "releaseInfo": "2021",
       "description": "On Disney+/Hulu"
     },
@@ -132,6 +160,8 @@
       "name": "Inside Out 2",
       "poster": "https://images.metahub.space/poster/medium/tt22022452/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt22022452/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22022452/img",
       "releaseInfo": "2024",
       "description": "On Disney+"
     },
@@ -141,6 +171,8 @@
       "name": "Moana 2",
       "poster": "https://images.metahub.space/poster/medium/tt13622970/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13622970/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13622970/img",
       "releaseInfo": "2024",
       "description": "On Disney+"
     },
@@ -150,6 +182,8 @@
       "name": "Wicked: For Good",
       "poster": "https://images.metahub.space/poster/medium/tt19847976/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt19847976/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19847976/img",
       "releaseInfo": "2025",
       "description": "On OTT"
     },
@@ -159,6 +193,8 @@
       "name": "Coco",
       "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -168,6 +204,8 @@
       "name": "Severance",
       "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
       "releaseInfo": "2022",
       "description": "On Apple TV+"
     },
@@ -177,6 +215,8 @@
       "name": "Silo",
       "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
       "releaseInfo": "2023",
       "description": "On Apple TV+"
     },
@@ -186,6 +226,8 @@
       "name": "The Last of Us",
       "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3581920/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3581920/img",
       "releaseInfo": "2023",
       "description": "On HBO/Max"
     },
@@ -195,6 +237,8 @@
       "name": "Squid Game",
       "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt10919420/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10919420/img",
       "releaseInfo": "2021",
       "description": "On Netflix"
     },
@@ -204,6 +248,8 @@
       "name": "Money Heist",
       "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt6468322/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6468322/img",
       "releaseInfo": "2017",
       "description": "On Netflix"
     },
@@ -213,6 +259,8 @@
       "name": "Animal",
       "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13751694/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13751694/img",
       "releaseInfo": "2023",
       "description": "On Netflix"
     },
@@ -222,6 +270,8 @@
       "name": "Jawan",
       "poster": "https://images.metahub.space/poster/medium/tt15354916/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt15354916/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15354916/img",
       "releaseInfo": "2023",
       "description": "On Netflix"
     },
@@ -231,6 +281,8 @@
       "name": "The White Lotus",
       "poster": "https://images.metahub.space/poster/medium/tt13406094/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13406094/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13406094/img",
       "releaseInfo": "2021",
       "description": "On HBO/Max"
     },
@@ -240,6 +292,8 @@
       "name": "The Pitt",
       "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt31938062/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
       "releaseInfo": "2025",
       "description": "On HBO/Max"
     },
@@ -249,6 +303,8 @@
       "name": "Adolescence",
       "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt31806037/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31806037/img",
       "releaseInfo": "2025",
       "description": "On Netflix"
     },
@@ -258,6 +314,8 @@
       "name": "Dept. Q",
       "poster": "https://images.metahub.space/poster/medium/tt27995114/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27995114/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27995114/img",
       "releaseInfo": "2025",
       "description": "On Netflix"
     },
@@ -267,6 +325,8 @@
       "name": "MobLand",
       "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt31510819/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
       "releaseInfo": "2025",
       "description": "On Paramount+"
     },
@@ -276,6 +336,8 @@
       "name": "Paradise",
       "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt27444205/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27444205/img",
       "releaseInfo": "2025",
       "description": "On Disney+/Hulu"
     },
@@ -285,6 +347,8 @@
       "name": "The Studio",
       "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
       "releaseInfo": "2025",
       "description": "On Apple TV+"
     },
@@ -294,6 +358,8 @@
       "name": "Andor",
       "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9253284/img",
       "releaseInfo": "2022",
       "description": "On Disney+"
     },
@@ -303,6 +369,8 @@
       "name": "A Complete Unknown",
       "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11563598/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11563598/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -312,6 +380,8 @@
       "name": "Conclave",
       "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt20215234/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20215234/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -321,6 +391,8 @@
       "name": "The Wild Robot",
       "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt29623480/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29623480/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -330,6 +402,8 @@
       "name": "Flow",
       "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt4772188/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4772188/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -339,6 +413,8 @@
       "name": "The Brutalist",
       "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt8999762/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8999762/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -348,6 +424,8 @@
       "name": "Nosferatu",
       "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5040012/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5040012/img",
       "releaseInfo": "2024",
       "description": "Horror \u00b7 On OTT"
     }

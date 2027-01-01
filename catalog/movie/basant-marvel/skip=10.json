@@ -6,6 +6,8 @@
       "name": "Blade",
       "poster": "https://images.metahub.space/poster/medium/tt0120611/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0120611/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0120611/img",
       "releaseInfo": "1998",
       "description": "On OTT"
     },
@@ -15,6 +17,8 @@
       "name": "Fantastic Four",
       "poster": "https://images.metahub.space/poster/medium/tt0120667/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0120667/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0120667/img",
       "releaseInfo": "2005",
       "description": "On Disney+"
     },
@@ -24,6 +28,8 @@
       "name": "Jessica Jones",
       "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2357547/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2357547/img",
       "releaseInfo": "2015",
       "description": "On Disney+"
     },
@@ -33,6 +39,8 @@
       "name": "Luke Cage",
       "poster": "https://images.metahub.space/poster/medium/tt3322314/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3322314/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3322314/img",
       "releaseInfo": "2016",
       "description": "On Disney+"
     },
@@ -42,6 +50,8 @@
       "name": "Iron Fist",
       "poster": "https://images.metahub.space/poster/medium/tt3322310/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3322310/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3322310/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -51,6 +61,8 @@
       "name": "The Defenders",
       "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt4230076/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4230076/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -60,6 +72,8 @@
       "name": "Agent Carter",
       "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3475734/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3475734/img",
       "releaseInfo": "2015",
       "description": "On Disney+"
     },
@@ -69,6 +83,8 @@
       "name": "Agents of S.H.I.E.L.D.",
       "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2364582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2364582/img",
       "releaseInfo": "2013",
       "description": "On Disney+"
     },
@@ -78,6 +94,8 @@
       "name": "Runaways",
       "poster": "https://images.metahub.space/poster/medium/tt1236246/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1236246/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1236246/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -87,6 +105,8 @@
       "name": "Cloak & Dagger",
       "poster": "https://images.metahub.space/poster/medium/tt5614844/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5614844/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5614844/img",
       "releaseInfo": "2018",
       "description": "On Disney+"
     },
@@ -96,6 +116,8 @@
       "name": "The Punisher",
       "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5675620/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -105,6 +127,8 @@
       "name": "Venom",
       "poster": "https://images.metahub.space/poster/medium/tt1270797/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1270797/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
       "releaseInfo": "2018",
       "description": "On OTT"
     },
@@ -114,6 +138,8 @@
       "name": "Morbius",
       "poster": "https://images.metahub.space/poster/medium/tt5108870/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5108870/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5108870/img",
       "releaseInfo": "2022",
       "description": "On OTT"
     },
@@ -123,6 +149,8 @@
       "name": "Madame Web",
       "poster": "https://images.metahub.space/poster/medium/tt11057302/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11057302/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11057302/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -132,6 +160,8 @@
       "name": "Secret Invasion",
       "poster": "https://images.metahub.space/poster/medium/tt13157618/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13157618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13157618/img",
       "releaseInfo": "2023",
       "description": "On Disney+"
     },
@@ -141,6 +171,8 @@
       "name": "X-Men: First Class",
       "poster": "https://images.metahub.space/poster/medium/tt1270798/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1270798/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1270798/img",
       "releaseInfo": "2011",
       "description": "On Disney+"
     },
@@ -150,6 +182,8 @@
       "name": "X-Men: Apocalypse",
       "poster": "https://images.metahub.space/poster/medium/tt3385516/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3385516/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3385516/img",
       "releaseInfo": "2016",
       "description": "On Disney+"
     },
@@ -159,6 +193,8 @@
       "name": "The Wolverine",
       "poster": "https://images.metahub.space/poster/medium/tt1430132/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1430132/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1430132/img",
       "releaseInfo": "2013",
       "description": "On Disney+"
     }

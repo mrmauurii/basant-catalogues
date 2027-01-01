@@ -6,6 +6,8 @@
       "name": "The Punisher",
       "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5675620/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
       "releaseInfo": "2017",
       "description": "On Disney+"
     },
@@ -15,6 +17,8 @@
       "name": "Venom",
       "poster": "https://images.metahub.space/poster/medium/tt1270797/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1270797/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
       "releaseInfo": "2018",
       "description": "On OTT"
     },
@@ -24,6 +28,8 @@
       "name": "Morbius",
       "poster": "https://images.metahub.space/poster/medium/tt5108870/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt5108870/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5108870/img",
       "releaseInfo": "2022",
       "description": "On OTT"
     },
@@ -33,6 +39,8 @@
       "name": "Madame Web",
       "poster": "https://images.metahub.space/poster/medium/tt11057302/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt11057302/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11057302/img",
       "releaseInfo": "2024",
       "description": "On OTT"
     },
@@ -42,6 +50,8 @@
       "name": "Secret Invasion",
       "poster": "https://images.metahub.space/poster/medium/tt13157618/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13157618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13157618/img",
       "releaseInfo": "2023",
       "description": "On Disney+"
     },
@@ -51,6 +61,8 @@
       "name": "X-Men: First Class",
       "poster": "https://images.metahub.space/poster/medium/tt1270798/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1270798/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1270798/img",
       "releaseInfo": "2011",
       "description": "On Disney+"
     },
@@ -60,6 +72,8 @@
       "name": "X-Men: Apocalypse",
       "poster": "https://images.metahub.space/poster/medium/tt3385516/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3385516/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3385516/img",
       "releaseInfo": "2016",
       "description": "On Disney+"
     },
@@ -69,6 +83,8 @@
       "name": "The Wolverine",
       "poster": "https://images.metahub.space/poster/medium/tt1430132/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1430132/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1430132/img",
       "releaseInfo": "2013",
       "description": "On Disney+"
     }

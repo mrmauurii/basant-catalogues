@@ -6,6 +6,8 @@
       "name": "Wake Up Sid",
       "poster": "https://images.metahub.space/poster/medium/tt1324059/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1324059/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1324059/img",
       "releaseInfo": "2009",
       "description": "On OTT"
     },
@@ -15,6 +17,8 @@
       "name": "Yeh Jawaani Hai Deewani",
       "poster": "https://images.metahub.space/poster/medium/tt2178470/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2178470/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2178470/img",
       "releaseInfo": "2013",
       "description": "On OTT"
     },
@@ -24,6 +28,8 @@
       "name": "Jab We Met",
       "poster": "https://images.metahub.space/poster/medium/tt1093370/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1093370/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1093370/img",
       "releaseInfo": "2007",
       "description": "On OTT"
     }

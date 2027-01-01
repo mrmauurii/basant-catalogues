@@ -6,6 +6,8 @@
       "name": "The Godfather",
       "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0068646/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
       "releaseInfo": "1972",
       "description": "On OTT"
     },
@@ -15,6 +17,8 @@
       "name": "Pulp Fiction",
       "poster": "https://images.metahub.space/poster/medium/tt0110912/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0110912/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0110912/img",
       "releaseInfo": "1994",
       "description": "On OTT"
     },
@@ -24,6 +28,8 @@
       "name": "GoodFellas",
       "poster": "https://images.metahub.space/poster/medium/tt0099685/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0099685/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0099685/img",
       "releaseInfo": "1990",
       "description": "On OTT"
     },
@@ -33,6 +39,8 @@
       "name": "Spirited Away",
       "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0245429/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0245429/img",
       "releaseInfo": "2001",
       "description": "Family animation \u00b7 On OTT"
     },
@@ -42,6 +50,8 @@
       "name": "Toy Story",
       "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0114709/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0114709/img",
       "releaseInfo": "1995",
       "description": "Family animation \u00b7 On Disney+"
     },
@@ -51,6 +61,8 @@
       "name": "Finding Nemo",
       "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0266543/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
       "releaseInfo": "2003",
       "description": "Family animation \u00b7 On Disney+"
     },
@@ -60,6 +72,8 @@
       "name": "Up",
       "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1049413/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1049413/img",
       "releaseInfo": "2009",
       "description": "Family animation \u00b7 On Disney+"
     },
@@ -69,6 +83,8 @@
       "name": "WALL\u00b7E",
       "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0910970/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0910970/img",
       "releaseInfo": "2008",
       "description": "Family animation \u00b7 On Disney+"
     },
@@ -78,6 +94,8 @@
       "name": "The Lion King",
       "poster": "https://images.metahub.space/poster/medium/tt0110357/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0110357/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0110357/img",
       "releaseInfo": "1994",
       "description": "Family animation \u00b7 On Disney+"
     },
@@ -87,6 +105,8 @@
       "name": "Better Call Saul",
       "poster": "https://images.metahub.space/poster/medium/tt3032476/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3032476/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3032476/img",
       "releaseInfo": "2015",
       "description": "On Netflix"
     },
@@ -96,6 +116,8 @@
       "name": "The Wire",
       "poster": "https://images.metahub.space/poster/medium/tt0306414/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0306414/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0306414/img",
       "releaseInfo": "2002",
       "description": "On HBO/Max"
     }

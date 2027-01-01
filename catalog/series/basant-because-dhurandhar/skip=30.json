@@ -6,6 +6,8 @@
       "name": "Omkara",
       "poster": "https://images.metahub.space/poster/medium/tt0488414/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0488414/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0488414/img",
       "releaseInfo": "2006",
       "description": "On OTT"
     },
@@ -15,6 +17,8 @@
       "name": "Maqbool",
       "poster": "https://images.metahub.space/poster/medium/tt0379370/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0379370/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0379370/img",
       "releaseInfo": "2003",
       "description": "On OTT"
     },
@@ -24,6 +28,8 @@
       "name": "Haider",
       "poster": "https://images.metahub.space/poster/medium/tt3390572/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3390572/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3390572/img",
       "releaseInfo": "2014",
       "description": "On OTT"
     },
@@ -33,6 +39,8 @@
       "name": "Kaminey",
       "poster": "https://images.metahub.space/poster/medium/tt1274295/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1274295/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1274295/img",
       "releaseInfo": "2009",
       "description": "On OTT"
     },
@@ -42,6 +50,8 @@
       "name": "Ugly",
       "poster": "https://images.metahub.space/poster/medium/tt2882328/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2882328/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2882328/img",
       "releaseInfo": "2013",
       "description": "On OTT"
     },
@@ -51,6 +61,8 @@
       "name": "Special Ops 1.5: The Himmat Story",
       "poster": "https://images.metahub.space/poster/medium/tt13899566/img",
       "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt13899566/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13899566/img",
       "releaseInfo": "2021",
       "description": "On Disney+ Hotstar"
     }
