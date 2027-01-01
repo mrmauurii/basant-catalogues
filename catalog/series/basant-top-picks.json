@@ -1,0 +1,103 @@
+{
+  "metas": [
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Hindi crime \u00b7 On Prime Video"
+    },
+    {
+      "id": "tt27922706",
+      "type": "movie",
+      "name": "Chhaava",
+      "poster": "https://images.metahub.space/poster/medium/tt27922706/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "Hindi historical action \u00b7 On Netflix"
+    },
+    {
+      "id": "tt8291224",
+      "type": "movie",
+      "name": "Uri: The Surgical Strike",
+      "poster": "https://images.metahub.space/poster/medium/tt8291224/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "Prestige sci-fi \u00b7 On Apple TV+"
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "Prestige sci-fi \u00b7 On Apple TV+"
+    },
+    {
+      "id": "tt30495117",
+      "type": "series",
+      "name": "The Twin",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "Thriller \u00b7 On Netflix"
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "name": "Parasite",
+      "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "Thriller \u00b7 On OTT"
+    },
+    {
+      "id": "tt4857264",
+      "type": "movie",
+      "name": "The Invisible Guest",
+      "poster": "https://images.metahub.space/poster/medium/tt4857264/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "Twist thriller \u00b7 On OTT"
+    },
+    {
+      "id": "tt7366338",
+      "type": "series",
+      "name": "Chernobyl",
+      "poster": "https://images.metahub.space/poster/medium/tt7366338/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt6723592",
+      "type": "movie",
+      "name": "Tenet",
+      "poster": "https://images.metahub.space/poster/medium/tt6723592/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt3289956",
+      "type": "movie",
+      "name": "The Autopsy of Jane Doe",
+      "poster": "https://images.metahub.space/poster/medium/tt3289956/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "Horror \u00b7 On OTT"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "community.basant.catalogues",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "name": "Boonie",
   "description": "Netflix-style personal rows for Basant: Top 10 in the World, Trending, Top Picks, Because You Watched, Trending in India, Bollywood, Watchlist, Coming Soon. Mixed movies+series. Catalogue only \u2014 streams via TorBox.",
   "logo": "https://images.metahub.space/poster/medium/tt4574334/img",
@@ -8,6 +8,7 @@
     "catalog"
   ],
   "types": [
+    "all",
     "movie",
     "series"
   ],
@@ -16,62 +17,62 @@
   ],
   "catalogs": [
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-top10-world",
       "name": "Top 10 World"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-trending",
       "name": "Trending Now"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-top-picks",
       "name": "Top Picks"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-because-dhurandhar",
       "name": "Because You Watched"
     },
     {
-      "type": "series",
+      "type": "all",
       "id": "basant-because-scifi",
       "name": "More Like Pluribus"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-new-ott",
       "name": "New on OTT"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-in-theatre",
       "name": "In Theatre Now"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-india",
       "name": "India Trending"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-bollywood",
       "name": "Bollywood"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-marvel",
       "name": "Marvel & More"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-watchlist",
       "name": "Watchlist"
     },
     {
-      "type": "movie",
+      "type": "all",
       "id": "basant-coming-soon",
       "name": "Coming Soon"
     }

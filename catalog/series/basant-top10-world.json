@@ -1,0 +1,94 @@
+{
+  "metas": [
+    {
+      "id": "tt30495117",
+      "type": "series",
+      "name": "The Twin",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "#1 \u00b7 New 1 Jan 2027 \u00b7 On Netflix"
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "#2 \u00b7 Season finale 1 Jan \u00b7 On Paramount+"
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "#3 \u00b7 Final season \u00b7 On Netflix"
+    },
+    {
+      "id": "tt2948372",
+      "type": "movie",
+      "name": "Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "description": "#4 \u00b7 New 1 Jan \u00b7 On Netflix"
+    },
+    {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "#5 \u00b7 Global hit \u00b7 On Netflix"
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "#6 \u00b7 On HBO/Max"
+    },
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "#7 \u00b7 On Prime Video"
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "#8 \u00b7 On Apple TV+"
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "#9 \u00b7 On Apple TV+"
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "#10 \u00b7 On Netflix"
+    }
+  ]
+}
