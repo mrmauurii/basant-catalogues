@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "On Prime Video"
-    },
-    {
       "id": "tt34365591",
       "type": "movie",
       "name": "Mahavatar Narsimha",
@@ -98,6 +89,87 @@
       "posterShape": "poster",
       "releaseInfo": "2024",
       "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt13868972",
+      "type": "series",
+      "name": "Rocket Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt13868972/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On SonyLIV"
+    },
+    {
+      "id": "tt10530900",
+      "type": "series",
+      "name": "Gullak",
+      "poster": "https://images.metahub.space/poster/medium/tt10530900/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On SonyLIV"
+    },
+    {
+      "id": "tt4742876",
+      "type": "series",
+      "name": "TVF Pitchers",
+      "poster": "https://images.metahub.space/poster/medium/tt4742876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt15354916",
+      "type": "movie",
+      "name": "Jawan",
+      "poster": "https://images.metahub.space/poster/medium/tt15354916/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt12844910",
+      "type": "movie",
+      "name": "Pathaan",
+      "poster": "https://images.metahub.space/poster/medium/tt12844910/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt26660021",
+      "type": "movie",
+      "name": "Aavesham",
+      "poster": "https://images.metahub.space/poster/medium/tt26660021/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt28288786",
+      "type": "movie",
+      "name": "Premalu",
+      "poster": "https://images.metahub.space/poster/medium/tt28288786/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Disney+ Hotstar"
+    },
+    {
+      "id": "tt26548265",
+      "type": "movie",
+      "name": "Maharaja",
+      "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt27118357",
+      "type": "movie",
+      "name": "Amaran",
+      "poster": "https://images.metahub.space/poster/medium/tt27118357/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Netflix"
     }
   ]
 }

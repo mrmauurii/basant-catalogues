@@ -100,15 +100,6 @@
       "description": "On OTT \u00b7 From your watchlist"
     },
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "On Prime Video since Oct 2026"
-    },
-    {
       "id": "tt1448754",
       "type": "movie",
       "name": "Thanksgiving",

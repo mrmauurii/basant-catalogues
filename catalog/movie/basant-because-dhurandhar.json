@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Hindi crime saga \u00b7 On Prime Video"
-    },
-    {
       "id": "tt27922706",
       "type": "movie",
       "name": "Chhaava",
@@ -98,6 +89,141 @@
       "posterShape": "poster",
       "releaseInfo": "2024",
       "description": "On Netflix"
+    },
+    {
+      "id": "tt2377938",
+      "type": "movie",
+      "name": "Special 26",
+      "poster": "https://images.metahub.space/poster/medium/tt2377938/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "description": "Hindi crime \u00b7 On OTT"
+    },
+    {
+      "id": "tt3848892",
+      "type": "movie",
+      "name": "Baby",
+      "poster": "https://images.metahub.space/poster/medium/tt3848892/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "Hindi spy thriller \u00b7 On OTT"
+    },
+    {
+      "id": "tt4387040",
+      "type": "movie",
+      "name": "Airlift",
+      "poster": "https://images.metahub.space/poster/medium/tt4387040/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt7098658",
+      "type": "movie",
+      "name": "Raazi",
+      "poster": "https://images.metahub.space/poster/medium/tt7098658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt6264938",
+      "type": "movie",
+      "name": "Kesari",
+      "poster": "https://images.metahub.space/poster/medium/tt6264938/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt10280296",
+      "type": "movie",
+      "name": "Sardar Udham",
+      "poster": "https://images.metahub.space/poster/medium/tt10280296/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt30970235",
+      "type": "movie",
+      "name": "Article 370",
+      "poster": "https://images.metahub.space/poster/medium/tt30970235/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt13818368",
+      "type": "movie",
+      "name": "Fighter",
+      "poster": "https://images.metahub.space/poster/medium/tt13818368/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt18411490",
+      "type": "movie",
+      "name": "Tiger 3",
+      "poster": "https://images.metahub.space/poster/medium/tt18411490/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt0499556",
+      "type": "movie",
+      "name": "War",
+      "poster": "https://images.metahub.space/poster/medium/tt0499556/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt2905838",
+      "type": "movie",
+      "name": "Bang Bang",
+      "poster": "https://images.metahub.space/poster/medium/tt2905838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2016894",
+      "type": "movie",
+      "name": "Ek Tha Tiger",
+      "poster": "https://images.metahub.space/poster/medium/tt2016894/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt5956100",
+      "type": "movie",
+      "name": "Tiger Zinda Hai",
+      "poster": "https://images.metahub.space/poster/medium/tt5956100/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt3495000",
+      "type": "movie",
+      "name": "Mardaani",
+      "poster": "https://images.metahub.space/poster/medium/tt3495000/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt5668770",
+      "type": "movie",
+      "name": "Mardaani 2",
+      "poster": "https://images.metahub.space/poster/medium/tt5668770/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "description": "On OTT"
     }
   ]
 }

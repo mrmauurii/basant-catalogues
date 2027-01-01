@@ -55,22 +55,13 @@
       "description": "#6 \u00b7 On HBO/Max"
     },
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "#7 \u00b7 On Prime Video"
-    },
-    {
       "id": "tt11280740",
       "type": "series",
       "name": "Severance",
       "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "description": "#8 \u00b7 On Apple TV+"
+      "description": "#7 \u00b7 On Apple TV+"
     },
     {
       "id": "tt14688458",
@@ -79,7 +70,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
       "posterShape": "poster",
       "releaseInfo": "2023",
-      "description": "#9 \u00b7 On Apple TV+"
+      "description": "#8 \u00b7 On Apple TV+"
     },
     {
       "id": "tt10919420",
@@ -88,6 +79,15 @@
       "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
       "posterShape": "poster",
       "releaseInfo": "2021",
+      "description": "#9 \u00b7 On Netflix"
+    },
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Wednesday",
+      "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
       "description": "#10 \u00b7 On Netflix"
     }
   ]

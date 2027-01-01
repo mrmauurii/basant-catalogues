@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Hindi crime \u00b7 On Prime Video"
-    },
-    {
       "id": "tt27922706",
       "type": "movie",
       "name": "Chhaava",
@@ -98,6 +89,177 @@
       "posterShape": "poster",
       "releaseInfo": "2016",
       "description": "Horror \u00b7 On OTT"
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "description": "Twist thriller \u00b7 On OTT"
+    },
+    {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Seven",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "description": "Crime thriller \u00b7 On OTT"
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "poster": "https://images.metahub.space/poster/medium/tt2582802/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "Family animation \u00b7 On Disney+"
+    },
+    {
+      "id": "tt22022452",
+      "type": "movie",
+      "name": "Inside Out 2",
+      "poster": "https://images.metahub.space/poster/medium/tt22022452/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Family animation \u00b7 On Disney+"
+    },
+    {
+      "id": "tt13622970",
+      "type": "movie",
+      "name": "Moana 2",
+      "poster": "https://images.metahub.space/poster/medium/tt13622970/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "Family animation \u00b7 On Disney+"
+    },
+    {
+      "id": "tt19847976",
+      "type": "movie",
+      "name": "Wicked: For Good",
+      "poster": "https://images.metahub.space/poster/medium/tt19847976/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "On OTT"
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Chapter 4",
+      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Prime Video"
+    },
+    {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "The Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Netflix/Max"
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt2356777",
+      "type": "series",
+      "name": "True Detective",
+      "poster": "https://images.metahub.space/poster/medium/tt2356777/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Apple TV+"
+    },
+    {
+      "id": "tt15435876",
+      "type": "series",
+      "name": "The Penguin",
+      "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On HBO/Max"
+    },
+    {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Sh\u014dgun",
+      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt14452776",
+      "type": "series",
+      "name": "The Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt14452776/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt2802850",
+      "type": "series",
+      "name": "Fargo",
+      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "description": "On Disney+/Hulu"
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "description": "On Netflix"
+    },
+    {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "description": "On Netflix"
     }
   ]
 }

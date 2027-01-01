@@ -1,6 +1,6 @@
 {
   "id": "community.basant.catalogues",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "name": "Boonie",
   "description": "Netflix-style personal rows for Basant: Top 10 in the World, Trending, Top Picks, Because You Watched, Trending in India, Bollywood, Watchlist, Coming Soon. Mixed movies+series. Catalogue only \u2014 streams via TorBox.",
   "logo": "https://images.metahub.space/poster/medium/tt4574334/img",
@@ -75,6 +75,11 @@
       "type": "all",
       "id": "basant-coming-soon",
       "name": "Coming Soon"
+    },
+    {
+      "type": "all",
+      "id": "basant-watched",
+      "name": "Watched"
     }
   ],
   "behaviorHints": {
